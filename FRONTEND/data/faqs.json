@@ -1,0 +1,26 @@
+[
+  {
+    "q": "Do I need to sign up before I can book a room?",
+    "a": "You can go through the listings without an account, but to book a listing you need to create a Dormio account. If you start a booking while signed out, we will ask you to log in or register first."
+  },
+  {
+    "q": "What documents do I need to verify my student status?",
+    "a": "An official enrolment letter or the student id. Upload it during sign up and our team verifies it within one business day."
+  },
+  {
+    "q": "Can I book with a roommate?",
+    "a": "Yes. On the booking page, the booking form will show the limit for roommates for that specific listing."
+  },
+  {
+    "q": "Is the rent shown per month or per year?",
+    "a": "All prices on Dormio are listed in AED per month."
+  },
+  {
+    "q": "What happens after I submit a booking?",
+    "a": "You'll get a confirmation on screen and an email summary. The broker contacts you within 24 hours to arrange a viewing or move-in date."
+  },
+  {
+    "q": "Can I cancel or change a booking?",
+    "a": "Reach out through the Contact page with your booking reference and we will connect you with the broker directly."
+  }
+]

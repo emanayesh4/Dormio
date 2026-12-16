@@ -1,0 +1,6 @@
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dormio">
+  <rect x="2" y="2" width="28" height="28" rx="9" fill="#E8A23A"/>
+  <circle cx="13" cy="13" r="4.4" fill="none" stroke="#182621" stroke-width="2.2"/>
+  <path d="M16.1 16.1L25 25" stroke="#182621" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M21 21l2.3-2.3M23.6 23.6l2.3-2.3" stroke="#182621" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
