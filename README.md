@@ -1,4 +1,4 @@
-# Dormio — Student Accommodation Platform
+# Dormio: Student Accommodation Platform
 
 Dormio is a full-stack university project designed to help students find accommodation, view property details, make bookings, contact the service, and save roommate preferences.
 
